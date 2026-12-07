@@ -16,5 +16,7 @@
   "devDependencies": {
     "brittle": "4.5.0",
     "p2p-replicate": "*"
-  }
+  },
+  "status": "dormant",
+  "pending": []
 }
